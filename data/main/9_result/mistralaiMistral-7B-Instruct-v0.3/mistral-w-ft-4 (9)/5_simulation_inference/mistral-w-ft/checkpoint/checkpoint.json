@@ -1,0 +1,34 @@
+{
+  "last_timestamp_processed": "2024-04-30T15:29:00",
+  "state": {
+    "entered": false,
+    "entry_time": null,
+    "entry_price": null,
+    "side": "short",
+    "exited": false,
+    "exit_time": null,
+    "exit_price": null,
+    "exit_reason": null,
+    "pnl_pct": null,
+    "open_position": false,
+    "unrealized_pct": null,
+    "note": "Error in pricing: Stoploss is lower than entry price for short side position, please adjust stoploss or entry price"
+  },
+  "current_plan": {
+    "status": "No trade",
+    "brief_reason": "The RSI indicator is still indicating an overbought condition and the market sentiment remains bearish due to election-related uncertainty. It is recommended to wait for a clear bearish signal or a pullback before entering a new short position. As we are at the closing of the market, no fresh trade is advisable.",
+    "type": "none",
+    "entry_at": 0.0,
+    "target": 0.0,
+    "stoploss": 0.0
+  },
+  "last_close_plan": {
+    "status": "No trade",
+    "brief_reason": "The RSI indicator is still indicating an overbought condition and the market sentiment remains bearish due to election-related uncertainty. It is recommended to wait for a clear bearish signal or a pullback before entering a new short position. As we are at the closing of the market, no fresh trade is advisable.",
+    "type": "none",
+    "entry_at": 0.0,
+    "target": 0.0,
+    "stoploss": 0.0
+  },
+  "memory_str": "{\"side\": \"short\", \"entry_price\": 48166.3, \"exit_price\": 48200.0, \"pnl_pct\": -0.07, \"exit_reason\": \"stoploss\"}"
+}

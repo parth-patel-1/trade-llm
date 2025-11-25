@@ -1,0 +1,34 @@
+{
+  "last_timestamp_processed": "2024-04-30T15:29:00",
+  "state": {
+    "entered": false,
+    "entry_time": null,
+    "entry_price": null,
+    "side": null,
+    "exited": false,
+    "exit_time": null,
+    "exit_price": null,
+    "exit_reason": null,
+    "pnl_pct": null,
+    "open_position": false,
+    "unrealized_pct": null,
+    "note": null
+  },
+  "current_plan": {
+    "status": "No trade",
+    "brief_reason": "Given the market is closing, it is recommended to close the existing open long position and not carry it forward to the next session. The U.S. Federal Reserve policy decision on interest rate cut is due later this week, which adds to the uncertainty. The latest news about the cancellation of Debasish Dhar's nomination papers as a BJP candidate may have a minor impact on the market, but it is not significant enough to warrant holding the position overnight.",
+    "type": "none",
+    "entry_at": 0.0,
+    "target": 0.0,
+    "stoploss": 0.0
+  },
+  "last_close_plan": {
+    "status": "No trade",
+    "brief_reason": "Given the market is closing, it is recommended to close the existing open long position and not carry it forward to the next session. The U.S. Federal Reserve policy decision on interest rate cut is due later this week, which adds to the uncertainty. The latest news about the cancellation of Debasish Dhar's nomination papers as a BJP candidate may have a minor impact on the market, but it is not significant enough to warrant holding the position overnight.",
+    "type": "none",
+    "entry_at": 0.0,
+    "target": 0.0,
+    "stoploss": 0.0
+  },
+  "memory_str": "{\"side\": \"long\", \"entry_price\": 49587.65, \"exit_price\": 49300.0, \"pnl_pct\": -0.5801, \"exit_reason\": \"stoploss\"}"
+}

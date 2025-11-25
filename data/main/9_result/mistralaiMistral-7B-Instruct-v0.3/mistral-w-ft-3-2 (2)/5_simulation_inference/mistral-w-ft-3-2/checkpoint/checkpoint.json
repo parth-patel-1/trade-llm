@@ -1,0 +1,34 @@
+{
+  "last_timestamp_processed": "2024-04-30T15:29:00",
+  "state": {
+    "entered": false,
+    "entry_time": null,
+    "entry_price": null,
+    "side": null,
+    "exited": false,
+    "exit_time": null,
+    "exit_price": null,
+    "exit_reason": null,
+    "pnl_pct": null,
+    "open_position": false,
+    "unrealized_pct": null,
+    "note": null
+  },
+  "current_plan": {
+    "status": "No trade",
+    "brief_reason": "The market is closing, and it is not advisable to take a new trade at this time. The current open position remains open and will be carried forward to the next session. The Federal Reserve interest rate decision on May 2nd is still a major concern, and the recent political developments may impact the market direction. The RSI and MACD indicators suggest that the market may be overbought, but a clear daily, weekly, or monthly close after the Federal Reserve decision will provide a better understanding of the market's direction and potential resistance levels.",
+    "type": "none",
+    "entry_at": 0.0,
+    "target": 0.0,
+    "stoploss": 0.0
+  },
+  "last_close_plan": {
+    "status": "No trade",
+    "brief_reason": "The market is closing, and it is not advisable to take a new trade at this time. The current open position remains open and will be carried forward to the next session. The Federal Reserve interest rate decision on May 2nd is still a major concern, and the recent political developments may impact the market direction. The RSI and MACD indicators suggest that the market may be overbought, but a clear daily, weekly, or monthly close after the Federal Reserve decision will provide a better understanding of the market's direction and potential resistance levels.",
+    "type": "none",
+    "entry_at": 0.0,
+    "target": 0.0,
+    "stoploss": 0.0
+  },
+  "memory_str": "{\"side\": \"short\", \"entry_price\": 48161.75, \"exit_price\": 48200.0, \"pnl_pct\": -0.0794, \"exit_reason\": \"stoploss\"}"
+}

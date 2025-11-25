@@ -1,0 +1,47 @@
+
+run_name: mistral-qlora
+output_dir: runs/mistral-qlora
+seed: 42
+
+data:
+  path: finetuning_dataset_2.xlsx
+  system_col: system_prompt
+  user_col: user
+  assistant_col: assistant
+  shuffle: true
+  num_proc: 8
+
+model:
+  name_or_path: mistralai/Mistral-7B-Instruct-v0.3
+  trust_remote_code: true
+  use_qlora: true
+  load_in_8bit: true
+  load_in_4bit: false
+  bnb_8bit_use_double_quant: false
+  bnb_8bit_compute_dtype: bfloat16
+  gradient_checkpointing: true
+  gradient_checkpointing_use_reentrant: false
+
+lora:
+  r: 8
+  alpha: 15
+  dropout: 0.05
+  bias: none
+
+train:
+  num_train_epochs: 1
+  per_device_train_batch_size: 2
+  gradient_accumulation_steps: 4
+  learning_rate: 1.0e-4
+  lr_scheduler_type: cosine
+  warmup_ratio: 0.03
+  logging_steps: 5
+  save_steps: 500
+  save_total_limit: 2
+  bf16: auto
+  optim: paged_adamw_8bit
+  push_to_hub: false
+  hub_model_id: null
+
+merge_adapters: true
+save_merged_to: runs/mistral-qlora/merged

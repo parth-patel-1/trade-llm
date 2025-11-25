@@ -1,0 +1,34 @@
+{
+  "last_timestamp_processed": "2024-04-30T15:29:00",
+  "state": {
+    "entered": true,
+    "entry_time": "2024-04-30 15:16:00",
+    "entry_price": 49348.45,
+    "side": "long",
+    "exited": false,
+    "exit_time": null,
+    "exit_price": null,
+    "exit_reason": null,
+    "pnl_pct": null,
+    "open_position": true,
+    "unrealized_pct": -0.1157,
+    "note": null
+  },
+  "current_plan": {
+    "status": "Trade",
+    "brief_reason": "Price action shows strong bullish momentum despite recent pullback; MACD remains above signal line, RSI is overbought but not extreme, and the fifth-hour breakout above 49900 supports continuation. Volatility has increased, but no clear reversal signal. Carry forward with tighter stop-loss for risk control.",
+    "type": "long",
+    "entry_at": 49348.45,
+    "target": 49700.0,
+    "stoploss": 49200.0
+  },
+  "last_close_plan": {
+    "status": "Trade",
+    "brief_reason": "Price action shows strong bullish momentum despite recent pullback; MACD remains above signal line, RSI is overbought but not extreme, and the fifth-hour breakout above 49900 supports continuation. Volatility has increased, but no clear reversal signal. Carry forward with tighter stop-loss for risk control.",
+    "type": "long",
+    "entry_at": 49348.45,
+    "target": 49700.0,
+    "stoploss": 49200.0
+  },
+  "memory_str": "{\"side\": \"long\", \"entry_price\": 49348.45, \"exit_price\": 49600.0, \"pnl_pct\": 0.5097, \"exit_reason\": \"target\"}"
+}

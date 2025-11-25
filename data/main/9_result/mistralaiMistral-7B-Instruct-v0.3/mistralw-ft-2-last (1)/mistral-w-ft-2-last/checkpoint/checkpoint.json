@@ -1,0 +1,34 @@
+{
+  "last_timestamp_processed": "2024-04-30T15:29:00",
+  "state": {
+    "entered": false,
+    "entry_time": null,
+    "entry_price": null,
+    "side": "long",
+    "exited": false,
+    "exit_time": null,
+    "exit_price": null,
+    "exit_reason": null,
+    "pnl_pct": null,
+    "open_position": false,
+    "unrealized_pct": null,
+    "note": "Error in pricing: Stoploss is higher than entry price for long side position, please adjust stoploss or entry price"
+  },
+  "current_plan": {
+    "status": "No trade",
+    "brief_reason": "Given the ongoing election uncertainty, mixed corporate/banking headlines, and FII outflows, it is advisable to close the current open position at the market price and wait for a more favorable entry point in the next session.",
+    "type": "none",
+    "entry_at": 0.0,
+    "target": 0.0,
+    "stoploss": 0.0
+  },
+  "last_close_plan": {
+    "status": "No trade",
+    "brief_reason": "Given the ongoing election uncertainty, mixed corporate/banking headlines, and FII outflows, it is advisable to close the current open position at the market price and wait for a more favorable entry point in the next session.",
+    "type": "none",
+    "entry_at": 0.0,
+    "target": 0.0,
+    "stoploss": 0.0
+  },
+  "memory_str": "{\"side\": \"long\", \"entry_price\": 48625.45, \"exit_price\": 48300.0, \"pnl_pct\": -0.6693, \"exit_reason\": \"stoploss\"}"
+}

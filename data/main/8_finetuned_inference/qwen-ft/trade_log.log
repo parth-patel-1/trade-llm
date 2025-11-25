@@ -1,0 +1,1297 @@
+2025-11-07 10:55:04,981 - INFO - [Engine] Tick 0: 2023-12-29 15:15:00
+2025-11-07 10:55:04,982 - INFO - [Engine] Tick 1: 2024-01-01 09:15:00
+2025-11-07 10:55:18,078 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:55:18,808 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:55:18,839 - INFO - [Engine] Tick 2: 2024-01-01 10:15:00
+2025-11-07 10:55:22,170 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:55:22,220 - INFO - [Engine] Tick 3: 2024-01-01 11:15:00
+2025-11-07 10:55:25,722 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:55:25,748 - INFO - [Engine] Tick 4: 2024-01-01 12:15:00
+2025-11-07 10:55:29,585 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:55:29,617 - INFO - [Engine] Tick 5: 2024-01-01 13:15:00
+2025-11-07 10:55:32,850 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:55:32,878 - INFO - [Engine] Tick 6: 2024-01-01 14:15:00
+2025-11-07 10:55:36,167 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:55:36,198 - INFO - [Engine] Tick 7: 2024-01-01 15:15:00
+2025-11-07 10:55:39,682 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:55:40,742 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:55:40,775 - INFO - [Engine] Tick 8: 2024-01-02 09:15:00
+2025-11-07 10:55:43,722 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:55:44,618 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:55:44,649 - INFO - [Engine] Tick 9: 2024-01-02 10:15:00
+2025-11-07 10:55:47,595 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:55:47,626 - INFO - [Engine] Tick 10: 2024-01-02 11:15:00
+2025-11-07 10:55:50,157 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:55:50,188 - INFO - [Engine] Tick 11: 2024-01-02 12:15:00
+2025-11-07 10:55:52,888 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:55:52,920 - INFO - [Engine] Tick 12: 2024-01-02 13:15:00
+2025-11-07 10:55:55,783 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:55:55,816 - INFO - [Engine] Tick 13: 2024-01-02 14:15:00
+2025-11-07 10:55:58,426 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:55:58,456 - INFO - [Engine] Tick 14: 2024-01-02 15:15:00
+2025-11-07 10:56:00,784 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:56:01,588 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:56:01,619 - INFO - [Engine] Tick 15: 2024-01-03 09:15:00
+2025-11-07 10:56:05,139 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:56:06,102 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:56:06,132 - INFO - [Engine] Tick 16: 2024-01-03 10:15:00
+2025-11-07 10:56:09,722 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:56:09,754 - INFO - [Engine] Tick 17: 2024-01-03 11:15:00
+2025-11-07 10:56:12,983 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:56:13,013 - INFO - [Engine] Tick 18: 2024-01-03 12:15:00
+2025-11-07 10:56:16,552 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:56:16,583 - INFO - [Engine] Tick 19: 2024-01-03 13:15:00
+2025-11-07 10:56:19,672 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:56:19,700 - INFO - [Engine] Tick 20: 2024-01-03 14:15:00
+2025-11-07 10:56:23,083 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:56:23,115 - INFO - [Engine] Tick 21: 2024-01-03 15:15:00
+2025-11-07 10:56:26,092 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:56:26,978 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:56:27,010 - INFO - [Engine] Tick 22: 2024-01-04 09:15:00
+2025-11-07 10:56:30,813 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:56:31,720 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:56:31,751 - INFO - [Engine] Tick 23: 2024-01-04 10:15:00
+2025-11-07 10:56:35,295 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:56:35,331 - INFO - [Engine] Tick 24: 2024-01-04 11:15:00
+2025-11-07 10:56:38,566 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:56:38,597 - INFO - [Engine] Tick 25: 2024-01-04 12:15:00
+2025-11-07 10:56:42,003 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:56:42,034 - INFO - [Engine] Tick 26: 2024-01-04 13:15:00
+2025-11-07 10:56:44,879 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:56:44,910 - INFO - [Engine] Tick 27: 2024-01-04 14:15:00
+2025-11-07 10:56:47,743 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:56:47,775 - INFO - [Engine] Tick 28: 2024-01-04 15:15:00
+2025-11-07 10:56:50,812 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:56:51,690 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:56:51,725 - INFO - [Engine] Tick 29: 2024-01-05 09:15:00
+2025-11-07 10:56:55,391 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:56:56,288 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:56:56,324 - INFO - [Engine] Tick 30: 2024-01-05 10:15:00
+2025-11-07 10:57:00,124 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:57:00,157 - INFO - [Engine] Tick 31: 2024-01-05 11:15:00
+2025-11-07 10:57:04,066 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:57:04,098 - INFO - [Engine] Tick 32: 2024-01-05 12:15:00
+2025-11-07 10:57:07,763 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:57:07,796 - INFO - [Engine] Tick 33: 2024-01-05 13:15:00
+2025-11-07 10:57:11,051 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:57:11,081 - INFO - [Engine] Tick 34: 2024-01-05 14:15:00
+2025-11-07 10:57:14,317 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:57:14,348 - INFO - [Engine] Tick 35: 2024-01-05 15:15:00
+2025-11-07 10:57:17,564 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:57:18,423 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:57:18,456 - INFO - [Engine] Tick 36: 2024-01-08 09:15:00
+2025-11-07 10:57:22,845 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:57:23,655 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:57:23,686 - INFO - [Engine] Tick 37: 2024-01-08 10:15:00
+2025-11-07 10:57:27,118 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:57:27,152 - INFO - [Engine] Tick 38: 2024-01-08 11:15:00
+2025-11-07 10:57:31,431 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:57:31,463 - INFO - [Engine] Tick 39: 2024-01-08 12:15:00
+2025-11-07 10:57:34,832 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:57:34,864 - INFO - [Engine] Tick 40: 2024-01-08 13:15:00
+2025-11-07 10:57:38,230 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:57:38,262 - INFO - [Engine] Tick 41: 2024-01-08 14:15:00
+2025-11-07 10:57:42,147 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:57:42,181 - INFO - [Engine] Tick 42: 2024-01-08 15:15:00
+2025-11-07 10:57:46,192 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:57:47,014 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:57:47,047 - INFO - [Engine] Tick 43: 2024-01-09 09:15:00
+2025-11-07 10:57:50,453 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:57:51,151 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:57:51,183 - INFO - [Engine] Tick 44: 2024-01-09 10:15:00
+2025-11-07 10:57:53,824 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:57:53,857 - INFO - [Engine] Tick 45: 2024-01-09 11:15:00
+2025-11-07 10:57:56,613 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:57:56,644 - INFO - [Engine] Tick 46: 2024-01-09 12:15:00
+2025-11-07 10:57:59,055 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:57:59,090 - INFO - [Engine] Tick 47: 2024-01-09 13:15:00
+2025-11-07 10:58:01,272 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:58:01,302 - INFO - [Engine] Tick 48: 2024-01-09 14:15:00
+2025-11-07 10:58:03,917 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:58:03,949 - INFO - [Engine] Tick 49: 2024-01-09 15:15:00
+2025-11-07 10:58:06,743 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:58:07,559 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:58:07,592 - INFO - [Engine] Tick 50: 2024-01-10 09:15:00
+2025-11-07 10:58:12,265 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:58:13,104 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:58:13,135 - INFO - [Engine] Tick 51: 2024-01-10 10:15:00
+2025-11-07 10:58:15,860 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:58:15,892 - INFO - [Engine] Tick 52: 2024-01-10 11:15:00
+2025-11-07 10:58:19,022 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:58:19,054 - INFO - [Engine] Tick 53: 2024-01-10 12:15:00
+2025-11-07 10:58:22,098 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:58:22,128 - INFO - [Engine] Tick 54: 2024-01-10 13:15:00
+2025-11-07 10:58:24,835 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:58:24,866 - INFO - [Engine] Tick 55: 2024-01-10 14:15:00
+2025-11-07 10:58:28,034 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:58:28,065 - INFO - [Engine] Tick 56: 2024-01-10 15:15:00
+2025-11-07 10:58:31,068 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:58:31,900 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:58:31,932 - INFO - [Engine] Tick 57: 2024-01-11 09:15:00
+2025-11-07 10:58:35,797 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:58:36,449 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:59:54,434 - INFO - [Engine] Tick 0: 2024-01-11 10:15:00
+2025-11-07 10:59:57,357 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 10:59:57,397 - INFO - [Engine] Tick 1: 2024-01-11 11:15:00
+2025-11-07 11:00:00,481 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:00,516 - INFO - [Engine] Tick 2: 2024-01-11 12:15:00
+2025-11-07 11:00:03,479 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:03,509 - INFO - [Engine] Tick 3: 2024-01-11 13:15:00
+2025-11-07 11:00:06,567 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:06,599 - INFO - [Engine] Tick 4: 2024-01-11 14:15:00
+2025-11-07 11:00:09,520 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:09,551 - INFO - [Engine] Tick 5: 2024-01-11 15:15:00
+2025-11-07 11:00:12,463 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:13,153 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:13,188 - INFO - [Engine] Tick 6: 2024-01-12 09:15:00
+2025-11-07 11:00:17,093 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:17,845 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:17,876 - INFO - [Engine] Tick 7: 2024-01-12 10:15:00
+2025-11-07 11:00:20,791 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:20,824 - INFO - [Engine] Tick 8: 2024-01-12 11:15:00
+2025-11-07 11:00:23,563 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:23,596 - INFO - [Engine] Tick 9: 2024-01-12 12:15:00
+2025-11-07 11:00:26,353 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:26,386 - INFO - [Engine] Tick 10: 2024-01-12 13:15:00
+2025-11-07 11:00:29,015 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:29,047 - INFO - [Engine] Tick 11: 2024-01-12 14:15:00
+2025-11-07 11:00:31,428 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:31,460 - INFO - [Engine] Tick 12: 2024-01-12 15:15:00
+2025-11-07 11:00:34,243 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:34,851 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:34,885 - INFO - [Engine] Tick 13: 2024-01-15 09:15:00
+2025-11-07 11:00:38,091 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:38,759 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:38,792 - INFO - [Engine] Tick 14: 2024-01-15 10:15:00
+2025-11-07 11:00:42,330 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:42,363 - INFO - [Engine] Tick 15: 2024-01-15 11:15:00
+2025-11-07 11:00:45,687 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:45,719 - INFO - [Engine] Tick 16: 2024-01-15 12:15:00
+2025-11-07 11:00:49,183 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:49,217 - INFO - [Engine] Tick 17: 2024-01-15 13:15:00
+2025-11-07 11:00:52,824 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:52,856 - INFO - [Engine] Tick 18: 2024-01-15 14:15:00
+2025-11-07 11:00:56,011 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:56,044 - INFO - [Engine] Tick 19: 2024-01-15 15:15:00
+2025-11-07 11:00:58,707 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:59,534 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:00:59,568 - INFO - [Engine] Tick 20: 2024-01-16 09:15:00
+2025-11-07 11:01:03,441 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:01:04,291 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:01:04,327 - INFO - [Engine] Tick 21: 2024-01-16 10:15:00
+2025-11-07 11:01:07,449 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:01:07,481 - INFO - [Engine] Tick 22: 2024-01-16 11:15:00
+2025-11-07 11:01:10,559 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:01:10,591 - INFO - [Engine] Tick 23: 2024-01-16 12:15:00
+2025-11-07 11:01:13,482 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:01:13,516 - INFO - [Engine] Tick 24: 2024-01-16 13:15:00
+2025-11-07 11:01:16,532 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:01:16,565 - INFO - [Engine] Tick 25: 2024-01-16 14:15:00
+2025-11-07 11:01:19,848 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:01:19,880 - INFO - [Engine] Tick 26: 2024-01-16 15:15:00
+2025-11-07 11:01:23,031 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:01:23,890 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:01:23,929 - INFO - [Engine] Tick 27: 2024-01-17 09:15:00
+2025-11-07 11:01:27,498 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:01:28,352 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:01:28,390 - INFO - [Engine] Tick 28: 2024-01-17 10:15:00
+2025-11-07 11:01:32,164 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:01:32,197 - INFO - [Engine] Tick 29: 2024-01-17 11:15:00
+2025-11-07 11:01:36,289 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:01:36,321 - INFO - [Engine] Tick 30: 2024-01-17 12:15:00
+2025-11-07 11:01:40,364 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:01:40,397 - INFO - [Engine] Tick 31: 2024-01-17 13:15:00
+2025-11-07 11:01:43,679 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:01:43,712 - INFO - [Engine] Tick 32: 2024-01-17 14:15:00
+2025-11-07 11:01:47,112 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:01:47,145 - INFO - [Engine] Tick 33: 2024-01-17 15:15:00
+2025-11-07 11:01:50,768 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:01:51,581 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:01:51,615 - INFO - [Engine] Tick 34: 2024-01-18 09:15:00
+2025-11-07 11:01:55,979 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:01:56,716 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:01:56,751 - INFO - [Engine] Tick 35: 2024-01-18 10:15:00
+2025-11-07 11:02:00,896 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:02:00,929 - INFO - [Engine] Tick 36: 2024-01-18 11:15:00
+2025-11-07 11:02:04,893 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:02:04,931 - INFO - [Engine] Tick 37: 2024-01-18 12:15:00
+2025-11-07 11:02:09,140 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:02:09,173 - INFO - [Engine] Tick 38: 2024-01-18 13:15:00
+2025-11-07 11:02:12,786 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:02:12,819 - INFO - [Engine] Tick 39: 2024-01-18 14:15:00
+2025-11-07 11:02:16,129 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:02:16,163 - INFO - [Engine] Tick 40: 2024-01-18 15:15:00
+2025-11-07 11:02:19,590 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:02:20,416 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:02:20,453 - INFO - [Engine] Tick 41: 2024-01-19 09:15:00
+2025-11-07 11:02:24,622 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:02:25,382 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:02:25,415 - INFO - [Engine] Tick 42: 2024-01-19 10:15:00
+2025-11-07 11:02:28,706 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:02:28,740 - INFO - [Engine] Tick 43: 2024-01-19 11:15:00
+2025-11-07 11:02:32,259 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:02:32,293 - INFO - [Engine] Tick 44: 2024-01-19 12:15:00
+2025-11-07 11:02:35,946 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:02:35,981 - INFO - [Engine] Tick 45: 2024-01-19 13:15:00
+2025-11-07 11:02:39,608 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:02:39,642 - INFO - [Engine] Tick 46: 2024-01-19 14:15:00
+2025-11-07 11:02:42,851 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:02:42,885 - INFO - [Engine] Tick 47: 2024-01-19 15:15:00
+2025-11-07 11:02:46,307 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:02:47,105 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:02:47,141 - INFO - [Engine] Tick 48: 2024-01-20 09:15:00
+2025-11-07 11:02:49,768 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:02:50,642 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:02:50,675 - INFO - [Engine] Tick 49: 2024-01-20 10:15:00
+2025-11-07 11:02:53,663 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:02:53,698 - INFO - [Engine] Tick 50: 2024-01-20 11:15:00
+2025-11-07 11:02:56,306 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:02:56,339 - INFO - [Engine] Tick 51: 2024-01-20 12:15:00
+2025-11-07 11:02:59,085 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:02:59,117 - INFO - [Engine] Tick 52: 2024-01-20 13:15:00
+2025-11-07 11:03:02,653 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:03:02,687 - INFO - [Engine] Tick 53: 2024-01-20 14:15:00
+2025-11-07 11:03:06,302 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:03:06,339 - INFO - [Engine] Tick 54: 2024-01-20 15:15:00
+2025-11-07 11:03:10,081 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:03:11,242 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:03:11,276 - INFO - [Engine] Tick 55: 2024-01-23 09:15:00
+2025-11-07 11:03:14,984 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:03:15,974 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:03:16,009 - INFO - [Engine] Tick 56: 2024-01-23 10:15:00
+2025-11-07 11:03:19,125 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:03:19,160 - INFO - [Engine] Tick 57: 2024-01-23 11:15:00
+2025-11-07 11:03:21,759 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:03:21,792 - INFO - [Engine] Tick 58: 2024-01-23 12:15:00
+2025-11-07 11:03:24,834 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:03:24,870 - INFO - [Engine] Tick 59: 2024-01-23 13:15:00
+2025-11-07 11:03:28,352 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:03:28,386 - INFO - [Engine] Tick 60: 2024-01-23 14:15:00
+2025-11-07 11:03:31,403 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:03:31,435 - INFO - [Engine] Tick 61: 2024-01-23 15:15:00
+2025-11-07 11:03:34,140 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:03:34,906 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:03:34,940 - INFO - [Engine] Tick 62: 2024-01-24 09:15:00
+2025-11-07 11:03:39,459 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:03:40,258 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:03:40,290 - INFO - [Engine] Tick 63: 2024-01-24 10:15:00
+2025-11-07 11:03:43,478 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:03:43,513 - INFO - [Engine] Tick 64: 2024-01-24 11:15:00
+2025-11-07 11:03:46,546 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:03:46,580 - INFO - [Engine] Tick 65: 2024-01-24 12:15:00
+2025-11-07 11:03:49,795 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:03:49,829 - INFO - [Engine] Tick 66: 2024-01-24 13:15:00
+2025-11-07 11:03:53,332 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:03:53,366 - INFO - [Engine] Tick 67: 2024-01-24 14:15:00
+2025-11-07 11:03:57,226 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:03:57,260 - INFO - [Engine] Tick 68: 2024-01-24 15:15:00
+2025-11-07 11:04:01,243 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:04:02,122 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:04:02,157 - INFO - [Engine] Tick 69: 2024-01-25 09:15:00
+2025-11-07 11:04:06,821 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:04:07,635 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:04:07,671 - INFO - [Engine] Tick 70: 2024-01-25 10:15:00
+2025-11-07 11:04:10,778 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:04:10,814 - INFO - [Engine] Tick 71: 2024-01-25 11:15:00
+2025-11-07 11:04:14,042 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:04:14,075 - INFO - [Engine] Tick 72: 2024-01-25 12:15:00
+2025-11-07 11:04:17,486 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:04:17,521 - INFO - [Engine] Tick 73: 2024-01-25 13:15:00
+2025-11-07 11:04:20,880 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:04:20,913 - INFO - [Engine] Tick 74: 2024-01-25 14:15:00
+2025-11-07 11:04:24,678 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:04:24,712 - INFO - [Engine] Tick 75: 2024-01-25 15:15:00
+2025-11-07 11:04:28,058 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:04:28,937 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:04:28,975 - INFO - [Engine] Tick 76: 2024-01-29 09:15:00
+2025-11-07 11:04:32,819 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:04:33,668 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:04:33,702 - INFO - [Engine] Tick 77: 2024-01-29 10:15:00
+2025-11-07 11:04:37,164 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:04:37,202 - INFO - [Engine] Tick 78: 2024-01-29 11:15:00
+2025-11-07 11:04:40,550 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:04:40,584 - INFO - [Engine] Tick 79: 2024-01-29 12:15:00
+2025-11-07 11:04:44,334 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:04:44,368 - INFO - [Engine] Tick 80: 2024-01-29 13:15:00
+2025-11-07 11:04:48,031 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:04:48,066 - INFO - [Engine] Tick 81: 2024-01-29 14:15:00
+2025-11-07 11:04:51,761 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:04:51,795 - INFO - [Engine] Tick 82: 2024-01-29 15:15:00
+2025-11-07 11:04:55,342 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:04:56,159 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:04:56,213 - INFO - [Engine] Tick 83: 2024-01-30 09:15:00
+2025-11-07 11:04:59,820 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:05:00,735 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:05:00,770 - INFO - [Engine] Tick 84: 2024-01-30 10:15:00
+2025-11-07 11:05:04,118 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:05:04,154 - INFO - [Engine] Tick 85: 2024-01-30 11:15:00
+2025-11-07 11:05:07,449 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:05:07,489 - INFO - [Engine] Tick 86: 2024-01-30 12:15:00
+2025-11-07 11:05:10,959 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:05:10,994 - INFO - [Engine] Tick 87: 2024-01-30 13:15:00
+2025-11-07 11:05:14,292 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:05:14,327 - INFO - [Engine] Tick 88: 2024-01-30 14:15:00
+2025-11-07 11:05:17,632 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:05:17,668 - INFO - [Engine] Tick 89: 2024-01-30 15:15:00
+2025-11-07 11:05:21,505 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:05:22,402 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:05:22,438 - INFO - [Engine] Tick 90: 2024-01-31 09:15:00
+2025-11-07 11:05:25,521 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:05:26,487 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:05:26,522 - INFO - [Engine] Tick 91: 2024-01-31 10:15:00
+2025-11-07 11:05:29,141 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:05:29,176 - INFO - [Engine] Tick 92: 2024-01-31 11:15:00
+2025-11-07 11:05:31,599 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:05:31,635 - INFO - [Engine] Tick 93: 2024-01-31 12:15:00
+2025-11-07 11:05:34,863 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:05:34,899 - INFO - [Engine] Tick 94: 2024-01-31 13:15:00
+2025-11-07 11:05:38,476 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:05:38,510 - INFO - [Engine] Tick 95: 2024-01-31 14:15:00
+2025-11-07 11:05:41,746 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:05:41,782 - INFO - [Engine] Tick 96: 2024-01-31 15:15:00
+2025-11-07 11:05:44,926 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:05:45,825 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:05:45,862 - INFO - [Engine] Tick 97: 2024-02-01 09:15:00
+2025-11-07 11:05:49,419 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:05:50,302 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:05:50,343 - INFO - [Engine] Tick 98: 2024-02-01 10:15:00
+2025-11-07 11:05:53,091 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:05:53,126 - INFO - [Engine] Tick 99: 2024-02-01 11:15:00
+2025-11-07 11:05:56,300 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:05:56,333 - INFO - [Engine] Tick 100: 2024-02-01 12:15:00
+2025-11-07 11:06:00,022 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:06:00,060 - INFO - [Engine] Tick 101: 2024-02-01 13:15:00
+2025-11-07 11:06:03,935 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:06:03,970 - INFO - [Engine] Tick 102: 2024-02-01 14:15:00
+2025-11-07 11:06:07,760 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:06:07,793 - INFO - [Engine] Tick 103: 2024-02-01 15:15:00
+2025-11-07 11:06:11,178 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:06:12,034 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:06:12,073 - INFO - [Engine] Tick 104: 2024-02-02 09:15:00
+2025-11-07 11:06:14,713 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:06:15,572 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:06:15,607 - INFO - [Engine] Tick 105: 2024-02-02 10:15:00
+2025-11-07 11:06:18,677 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:06:18,712 - INFO - [Engine] Tick 106: 2024-02-02 11:15:00
+2025-11-07 11:06:21,845 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:06:21,881 - INFO - [Engine] Tick 107: 2024-02-02 12:15:00
+2025-11-07 11:06:25,317 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:06:25,353 - INFO - [Engine] Tick 108: 2024-02-02 13:15:00
+2025-11-07 11:06:28,554 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:06:28,589 - INFO - [Engine] Tick 109: 2024-02-02 14:15:00
+2025-11-07 11:06:31,528 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:06:31,565 - INFO - [Engine] Tick 110: 2024-02-02 15:15:00
+2025-11-07 11:06:35,227 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:06:36,193 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:06:36,228 - INFO - [Engine] Tick 111: 2024-02-05 09:15:00
+2025-11-07 11:06:39,255 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:06:40,027 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:06:40,062 - INFO - [Engine] Tick 112: 2024-02-05 10:15:00
+2025-11-07 11:06:43,398 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:06:43,435 - INFO - [Engine] Tick 113: 2024-02-05 11:15:00
+2025-11-07 11:06:47,069 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:06:47,104 - INFO - [Engine] Tick 114: 2024-02-05 12:15:00
+2025-11-07 11:06:50,477 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:06:50,514 - INFO - [Engine] Tick 115: 2024-02-05 13:15:00
+2025-11-07 11:06:53,815 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:06:53,850 - INFO - [Engine] Tick 116: 2024-02-05 14:15:00
+2025-11-07 11:06:57,070 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:06:57,105 - INFO - [Engine] Tick 117: 2024-02-05 15:15:00
+2025-11-07 11:07:00,752 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:07:01,707 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:07:01,748 - INFO - [Engine] Tick 118: 2024-02-06 09:15:00
+2025-11-07 11:07:06,349 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:07:07,192 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:07:07,226 - INFO - [Engine] Tick 119: 2024-02-06 10:15:00
+2025-11-07 11:07:10,731 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:07:10,769 - INFO - [Engine] Tick 120: 2024-02-06 11:15:00
+2025-11-07 11:07:14,502 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:07:14,537 - INFO - [Engine] Tick 121: 2024-02-06 12:15:00
+2025-11-07 11:07:18,005 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:07:18,040 - INFO - [Engine] Tick 122: 2024-02-06 13:15:00
+2025-11-07 11:07:21,536 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:07:21,571 - INFO - [Engine] Tick 123: 2024-02-06 14:15:00
+2025-11-07 11:07:25,233 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:07:25,272 - INFO - [Engine] Tick 124: 2024-02-06 15:15:00
+2025-11-07 11:07:28,647 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:07:29,497 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:07:29,534 - INFO - [Engine] Tick 125: 2024-02-07 09:15:00
+2025-11-07 11:07:33,224 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:07:34,044 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:07:34,080 - INFO - [Engine] Tick 126: 2024-02-07 10:15:00
+2025-11-07 11:07:37,186 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:07:37,224 - INFO - [Engine] Tick 127: 2024-02-07 11:15:00
+2025-11-07 11:07:40,486 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:07:40,522 - INFO - [Engine] Tick 128: 2024-02-07 12:15:00
+2025-11-07 11:07:43,883 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:07:43,922 - INFO - [Engine] Tick 129: 2024-02-07 13:15:00
+2025-11-07 11:07:47,584 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:07:47,620 - INFO - [Engine] Tick 130: 2024-02-07 14:15:00
+2025-11-07 11:07:51,055 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:07:51,091 - INFO - [Engine] Tick 131: 2024-02-07 15:15:00
+2025-11-07 11:07:54,596 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:07:55,446 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:07:55,484 - INFO - [Engine] Tick 132: 2024-02-08 09:15:00
+2025-11-07 11:07:59,634 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:08:00,363 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:08:00,399 - INFO - [Engine] Tick 133: 2024-02-08 10:15:00
+2025-11-07 11:08:03,172 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:08:03,208 - INFO - [Engine] Tick 134: 2024-02-08 11:15:00
+2025-11-07 11:08:06,141 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:08:06,178 - INFO - [Engine] Tick 135: 2024-02-08 12:15:00
+2025-11-07 11:08:09,255 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:08:09,292 - INFO - [Engine] Tick 136: 2024-02-08 13:15:00
+2025-11-07 11:08:12,506 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:08:12,545 - INFO - [Engine] Tick 137: 2024-02-08 14:15:00
+2025-11-07 11:08:15,731 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:08:15,772 - INFO - [Engine] Tick 138: 2024-02-08 15:15:00
+2025-11-07 11:08:18,904 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:08:19,831 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:08:19,870 - INFO - [Engine] Tick 139: 2024-02-09 09:15:00
+2025-11-07 11:08:24,401 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:08:25,243 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:08:25,281 - INFO - [Engine] Tick 140: 2024-02-09 10:15:00
+2025-11-07 11:08:28,676 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:08:28,712 - INFO - [Engine] Tick 141: 2024-02-09 11:15:00
+2025-11-07 11:08:31,932 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:08:31,969 - INFO - [Engine] Tick 142: 2024-02-09 12:15:00
+2025-11-07 11:08:35,362 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:08:35,399 - INFO - [Engine] Tick 143: 2024-02-09 13:15:00
+2025-11-07 11:08:38,562 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:08:38,599 - INFO - [Engine] Tick 144: 2024-02-09 14:15:00
+2025-11-07 11:08:42,246 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:08:42,283 - INFO - [Engine] Tick 145: 2024-02-09 15:15:00
+2025-11-07 11:08:45,443 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:08:46,312 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:08:46,351 - INFO - [Engine] Tick 146: 2024-02-12 09:15:00
+2025-11-07 11:08:50,754 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:08:51,779 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:08:51,815 - INFO - [Engine] Tick 147: 2024-02-12 10:15:00
+2025-11-07 11:08:54,908 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:08:54,944 - INFO - [Engine] Tick 148: 2024-02-12 11:15:00
+2025-11-07 11:08:57,817 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:08:57,854 - INFO - [Engine] Tick 149: 2024-02-12 12:15:00
+2025-11-07 11:09:01,069 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:09:01,106 - INFO - [Engine] Tick 150: 2024-02-12 13:15:00
+2025-11-07 11:09:04,346 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:09:04,382 - INFO - [Engine] Tick 151: 2024-02-12 14:15:00
+2025-11-07 11:09:07,828 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:09:07,866 - INFO - [Engine] Tick 152: 2024-02-12 15:15:00
+2025-11-07 11:09:10,807 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:09:11,638 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:09:11,676 - INFO - [Engine] Tick 153: 2024-02-13 09:15:00
+2025-11-07 11:09:15,576 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:09:16,345 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:09:16,384 - INFO - [Engine] Tick 154: 2024-02-13 10:15:00
+2025-11-07 11:09:20,181 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:09:20,219 - INFO - [Engine] Tick 155: 2024-02-13 11:15:00
+2025-11-07 11:09:23,943 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:09:23,979 - INFO - [Engine] Tick 156: 2024-02-13 12:15:00
+2025-11-07 11:09:27,468 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:09:27,509 - INFO - [Engine] Tick 157: 2024-02-13 13:15:00
+2025-11-07 11:09:30,978 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:09:31,013 - INFO - [Engine] Tick 158: 2024-02-13 14:15:00
+2025-11-07 11:09:34,905 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:09:34,938 - INFO - [Engine] Tick 159: 2024-02-13 15:15:00
+2025-11-07 11:09:37,720 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:09:38,567 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:09:38,604 - INFO - [Engine] Tick 160: 2024-02-14 09:15:00
+2025-11-07 11:09:42,912 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:09:43,807 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:09:43,843 - INFO - [Engine] Tick 161: 2024-02-14 10:15:00
+2025-11-07 11:09:47,380 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:09:47,416 - INFO - [Engine] Tick 162: 2024-02-14 11:15:00
+2025-11-07 11:09:50,884 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:09:50,921 - INFO - [Engine] Tick 163: 2024-02-14 12:15:00
+2025-11-07 11:09:54,795 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:09:54,831 - INFO - [Engine] Tick 164: 2024-02-14 13:15:00
+2025-11-07 11:09:57,705 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:09:57,741 - INFO - [Engine] Tick 165: 2024-02-14 14:15:00
+2025-11-07 11:10:00,354 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:00,393 - INFO - [Engine] Tick 166: 2024-02-14 15:15:00
+2025-11-07 11:10:02,770 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:03,488 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:03,525 - INFO - [Engine] Tick 167: 2024-02-15 09:15:00
+2025-11-07 11:10:08,313 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:08,991 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:09,028 - INFO - [Engine] Tick 168: 2024-02-15 10:15:00
+2025-11-07 11:10:12,397 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:12,436 - INFO - [Engine] Tick 169: 2024-02-15 11:15:00
+2025-11-07 11:10:15,973 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:16,012 - INFO - [Engine] Tick 170: 2024-02-15 12:15:00
+2025-11-07 11:10:19,363 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:19,400 - INFO - [Engine] Tick 171: 2024-02-15 13:15:00
+2025-11-07 11:10:22,426 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:22,464 - INFO - [Engine] Tick 172: 2024-02-15 14:15:00
+2025-11-07 11:10:25,355 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:25,392 - INFO - [Engine] Tick 173: 2024-02-15 15:15:00
+2025-11-07 11:10:28,399 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:29,585 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:29,625 - INFO - [Engine] Tick 174: 2024-02-16 09:15:00
+2025-11-07 11:10:32,660 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:33,812 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:33,848 - INFO - [Engine] Tick 175: 2024-02-16 10:15:00
+2025-11-07 11:10:36,601 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:36,639 - INFO - [Engine] Tick 176: 2024-02-16 11:15:00
+2025-11-07 11:10:39,157 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:39,196 - INFO - [Engine] Tick 177: 2024-02-16 12:15:00
+2025-11-07 11:10:41,924 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:41,961 - INFO - [Engine] Tick 178: 2024-02-16 13:15:00
+2025-11-07 11:10:44,406 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:44,444 - INFO - [Engine] Tick 179: 2024-02-16 14:15:00
+2025-11-07 11:10:46,955 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:46,993 - INFO - [Engine] Tick 180: 2024-02-16 15:15:00
+2025-11-07 11:10:49,672 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:50,625 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:50,664 - INFO - [Engine] Tick 181: 2024-02-19 09:15:00
+2025-11-07 11:10:53,820 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:54,487 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:54,524 - INFO - [Engine] Tick 182: 2024-02-19 10:15:00
+2025-11-07 11:10:58,045 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:10:58,083 - INFO - [Engine] Tick 183: 2024-02-19 11:15:00
+2025-11-07 11:11:01,272 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:11:01,312 - INFO - [Engine] Tick 184: 2024-02-19 12:15:00
+2025-11-07 11:11:04,486 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:11:04,522 - INFO - [Engine] Tick 185: 2024-02-19 13:15:00
+2025-11-07 11:11:07,826 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:11:07,864 - INFO - [Engine] Tick 186: 2024-02-19 14:15:00
+2025-11-07 11:11:10,958 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:11:10,995 - INFO - [Engine] Tick 187: 2024-02-19 15:15:00
+2025-11-07 11:11:14,038 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:11:14,817 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:11:14,857 - INFO - [Engine] Tick 188: 2024-02-20 09:15:00
+2025-11-07 11:11:18,358 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:11:19,135 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:11:19,176 - INFO - [Engine] Tick 189: 2024-02-20 10:15:00
+2025-11-07 11:11:22,276 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:11:22,314 - INFO - [Engine] Tick 190: 2024-02-20 11:15:00
+2025-11-07 11:11:25,477 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:11:25,513 - INFO - [Engine] Tick 191: 2024-02-20 12:15:00
+2025-11-07 11:11:28,658 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:11:28,695 - INFO - [Engine] Tick 192: 2024-02-20 13:15:00
+2025-11-07 11:11:31,811 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:11:31,854 - INFO - [Engine] Tick 193: 2024-02-20 14:15:00
+2025-11-07 11:11:35,154 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:11:35,193 - INFO - [Engine] Tick 194: 2024-02-20 15:15:00
+2025-11-07 11:11:38,283 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:11:39,108 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:11:39,147 - INFO - [Engine] Tick 195: 2024-02-21 09:15:00
+2025-11-07 11:11:43,136 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:11:43,980 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:11:44,017 - INFO - [Engine] Tick 196: 2024-02-21 10:15:00
+2025-11-07 11:11:46,801 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:11:46,836 - INFO - [Engine] Tick 197: 2024-02-21 11:15:00
+2025-11-07 11:11:49,861 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:11:49,899 - INFO - [Engine] Tick 198: 2024-02-21 12:15:00
+2025-11-07 11:11:52,794 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:11:52,834 - INFO - [Engine] Tick 199: 2024-02-21 13:15:00
+2025-11-07 11:11:55,709 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:11:55,749 - INFO - [Engine] Tick 200: 2024-02-21 14:15:00
+2025-11-07 11:11:58,748 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:11:58,786 - INFO - [Engine] Tick 201: 2024-02-21 15:15:00
+2025-11-07 11:12:01,679 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:02,597 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:02,637 - INFO - [Engine] Tick 202: 2024-02-22 09:15:00
+2025-11-07 11:12:07,052 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:07,949 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:07,986 - INFO - [Engine] Tick 203: 2024-02-22 10:15:00
+2025-11-07 11:12:10,704 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:10,743 - INFO - [Engine] Tick 204: 2024-02-22 11:15:00
+2025-11-07 11:12:13,517 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:13,555 - INFO - [Engine] Tick 205: 2024-02-22 12:15:00
+2025-11-07 11:12:16,704 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:16,743 - INFO - [Engine] Tick 206: 2024-02-22 13:15:00
+2025-11-07 11:12:19,796 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:19,838 - INFO - [Engine] Tick 207: 2024-02-22 14:15:00
+2025-11-07 11:12:23,172 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:23,209 - INFO - [Engine] Tick 208: 2024-02-22 15:15:00
+2025-11-07 11:12:26,186 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:26,980 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:27,030 - INFO - [Engine] Tick 209: 2024-02-23 09:15:00
+2025-11-07 11:12:30,499 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:31,323 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:31,362 - INFO - [Engine] Tick 210: 2024-02-23 10:15:00
+2025-11-07 11:12:34,876 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:34,914 - INFO - [Engine] Tick 211: 2024-02-23 11:15:00
+2025-11-07 11:12:38,519 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:38,558 - INFO - [Engine] Tick 212: 2024-02-23 12:15:00
+2025-11-07 11:12:41,680 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:41,719 - INFO - [Engine] Tick 213: 2024-02-23 13:15:00
+2025-11-07 11:12:44,859 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:44,897 - INFO - [Engine] Tick 214: 2024-02-23 14:15:00
+2025-11-07 11:12:47,973 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:48,011 - INFO - [Engine] Tick 215: 2024-02-23 15:15:00
+2025-11-07 11:12:51,213 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:52,012 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:52,051 - INFO - [Engine] Tick 216: 2024-02-26 09:15:00
+2025-11-07 11:12:55,172 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:56,205 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:56,244 - INFO - [Engine] Tick 217: 2024-02-26 10:15:00
+2025-11-07 11:12:59,587 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:12:59,624 - INFO - [Engine] Tick 218: 2024-02-26 11:15:00
+2025-11-07 11:13:02,904 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:13:02,942 - INFO - [Engine] Tick 219: 2024-02-26 12:15:00
+2025-11-07 11:13:06,124 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:13:06,162 - INFO - [Engine] Tick 220: 2024-02-26 13:15:00
+2025-11-07 11:13:09,900 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:13:09,938 - INFO - [Engine] Tick 221: 2024-02-26 14:15:00
+2025-11-07 11:13:13,696 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:13:13,735 - INFO - [Engine] Tick 222: 2024-02-26 15:15:00
+2025-11-07 11:13:17,433 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:13:18,240 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:13:18,281 - INFO - [Engine] Tick 223: 2024-02-27 09:15:00
+2025-11-07 11:13:21,973 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:13:22,896 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:13:22,938 - INFO - [Engine] Tick 224: 2024-02-27 10:15:00
+2025-11-07 11:13:26,729 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:13:26,769 - INFO - [Engine] Tick 225: 2024-02-27 11:15:00
+2025-11-07 11:13:30,571 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:13:30,608 - INFO - [Engine] Tick 226: 2024-02-27 12:15:00
+2025-11-07 11:13:33,833 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:13:33,869 - INFO - [Engine] Tick 227: 2024-02-27 13:15:00
+2025-11-07 11:13:37,088 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:13:37,128 - INFO - [Engine] Tick 228: 2024-02-27 14:15:00
+2025-11-07 11:13:40,411 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:13:40,448 - INFO - [Engine] Tick 229: 2024-02-27 15:15:00
+2025-11-07 11:13:43,608 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:13:44,389 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:13:44,439 - INFO - [Engine] Tick 230: 2024-02-28 09:15:00
+2025-11-07 11:13:47,948 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:13:48,793 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:13:48,831 - INFO - [Engine] Tick 231: 2024-02-28 10:15:00
+2025-11-07 11:13:51,497 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:13:51,537 - INFO - [Engine] Tick 232: 2024-02-28 11:15:00
+2025-11-07 11:13:54,798 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:13:54,838 - INFO - [Engine] Tick 233: 2024-02-28 12:15:00
+2025-11-07 11:13:58,537 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:13:58,576 - INFO - [Engine] Tick 234: 2024-02-28 13:15:00
+2025-11-07 11:14:02,405 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:14:02,444 - INFO - [Engine] Tick 235: 2024-02-28 14:15:00
+2025-11-07 11:14:05,823 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:14:05,863 - INFO - [Engine] Tick 236: 2024-02-28 15:15:00
+2025-11-07 11:14:09,286 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:14:10,371 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:14:10,412 - INFO - [Engine] Tick 237: 2024-02-29 09:15:00
+2025-11-07 11:14:13,786 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:14:14,917 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:14:14,960 - INFO - [Engine] Tick 238: 2024-02-29 10:15:00
+2025-11-07 11:14:18,432 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:14:18,471 - INFO - [Engine] Tick 239: 2024-02-29 11:15:00
+2025-11-07 11:14:22,195 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:14:22,238 - INFO - [Engine] Tick 240: 2024-02-29 12:15:00
+2025-11-07 11:14:25,915 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:14:25,952 - INFO - [Engine] Tick 241: 2024-02-29 13:15:00
+2025-11-07 11:14:29,716 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:14:29,757 - INFO - [Engine] Tick 242: 2024-02-29 14:15:00
+2025-11-07 11:14:33,334 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:14:33,376 - INFO - [Engine] Tick 243: 2024-02-29 15:15:00
+2025-11-07 11:14:37,110 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:14:38,087 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:14:38,128 - INFO - [Engine] Tick 244: 2024-03-01 09:15:00
+2025-11-07 11:14:42,224 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:14:42,975 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:14:43,014 - INFO - [Engine] Tick 245: 2024-03-01 10:15:00
+2025-11-07 11:14:46,582 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:14:46,621 - INFO - [Engine] Tick 246: 2024-03-01 11:15:00
+2025-11-07 11:14:50,326 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:14:50,368 - INFO - [Engine] Tick 247: 2024-03-01 12:15:00
+2025-11-07 11:14:53,883 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:14:53,922 - INFO - [Engine] Tick 248: 2024-03-01 13:15:00
+2025-11-07 11:14:56,784 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:14:56,822 - INFO - [Engine] Tick 249: 2024-03-01 14:15:00
+2025-11-07 11:14:59,849 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:14:59,888 - INFO - [Engine] Tick 250: 2024-03-01 15:15:00
+2025-11-07 11:15:03,308 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:04,129 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:04,169 - INFO - [Engine] Tick 251: 2024-03-04 09:15:00
+2025-11-07 11:15:07,630 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:08,439 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:08,479 - INFO - [Engine] Tick 252: 2024-03-04 10:15:00
+2025-11-07 11:15:10,974 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:11,012 - INFO - [Engine] Tick 253: 2024-03-04 11:15:00
+2025-11-07 11:15:13,817 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:13,856 - INFO - [Engine] Tick 254: 2024-03-04 12:15:00
+2025-11-07 11:15:16,780 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:16,817 - INFO - [Engine] Tick 255: 2024-03-04 13:15:00
+2025-11-07 11:15:19,593 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:19,632 - INFO - [Engine] Tick 256: 2024-03-04 14:15:00
+2025-11-07 11:15:22,416 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:22,457 - INFO - [Engine] Tick 257: 2024-03-04 15:15:00
+2025-11-07 11:15:25,221 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:26,058 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:26,099 - INFO - [Engine] Tick 258: 2024-03-05 09:15:00
+2025-11-07 11:15:30,116 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:30,944 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:30,983 - INFO - [Engine] Tick 259: 2024-03-05 10:15:00
+2025-11-07 11:15:34,174 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:34,215 - INFO - [Engine] Tick 260: 2024-03-05 11:15:00
+2025-11-07 11:15:37,061 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:37,101 - INFO - [Engine] Tick 261: 2024-03-05 12:15:00
+2025-11-07 11:15:40,294 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:40,352 - INFO - [Engine] Tick 262: 2024-03-05 13:15:00
+2025-11-07 11:15:43,541 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:43,581 - INFO - [Engine] Tick 263: 2024-03-05 14:15:00
+2025-11-07 11:15:46,548 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:46,588 - INFO - [Engine] Tick 264: 2024-03-05 15:15:00
+2025-11-07 11:15:49,715 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:50,584 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:50,625 - INFO - [Engine] Tick 265: 2024-03-06 09:15:00
+2025-11-07 11:15:53,967 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:54,788 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:54,829 - INFO - [Engine] Tick 266: 2024-03-06 10:15:00
+2025-11-07 11:15:57,820 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:15:57,860 - INFO - [Engine] Tick 267: 2024-03-06 11:15:00
+2025-11-07 11:16:00,824 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:16:00,864 - INFO - [Engine] Tick 268: 2024-03-06 12:15:00
+2025-11-07 11:16:03,784 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:16:03,824 - INFO - [Engine] Tick 269: 2024-03-06 13:15:00
+2025-11-07 11:16:06,978 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:16:07,019 - INFO - [Engine] Tick 270: 2024-03-06 14:15:00
+2025-11-07 11:16:10,141 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:16:10,183 - INFO - [Engine] Tick 271: 2024-03-06 15:15:00
+2025-11-07 11:16:13,701 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:16:14,631 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:16:14,672 - INFO - [Engine] Tick 272: 2024-03-07 09:15:00
+2025-11-07 11:16:18,010 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:16:18,939 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:16:18,980 - INFO - [Engine] Tick 273: 2024-03-07 10:15:00
+2025-11-07 11:16:22,400 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:16:22,443 - INFO - [Engine] Tick 274: 2024-03-07 11:15:00
+2025-11-07 11:16:25,188 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:16:25,246 - INFO - [Engine] Tick 275: 2024-03-07 12:15:00
+2025-11-07 11:16:28,184 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:16:28,226 - INFO - [Engine] Tick 276: 2024-03-07 13:15:00
+2025-11-07 11:16:31,228 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:16:31,267 - INFO - [Engine] Tick 277: 2024-03-07 14:15:00
+2025-11-07 11:16:34,351 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:16:34,390 - INFO - [Engine] Tick 278: 2024-03-07 15:15:00
+2025-11-07 11:16:37,678 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:16:38,881 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:16:38,922 - INFO - [Engine] Tick 279: 2024-03-11 09:15:00
+2025-11-07 11:16:42,417 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:16:43,393 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:16:43,432 - INFO - [Engine] Tick 280: 2024-03-11 10:15:00
+2025-11-07 11:16:45,907 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:16:45,948 - INFO - [Engine] Tick 281: 2024-03-11 11:15:00
+2025-11-07 11:16:48,436 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:16:48,478 - INFO - [Engine] Tick 282: 2024-03-11 12:15:00
+2025-11-07 11:16:51,301 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:16:51,342 - INFO - [Engine] Tick 283: 2024-03-11 13:15:00
+2025-11-07 11:16:53,979 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:16:54,019 - INFO - [Engine] Tick 284: 2024-03-11 14:15:00
+2025-11-07 11:16:57,018 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:16:57,058 - INFO - [Engine] Tick 285: 2024-03-11 15:15:00
+2025-11-07 11:16:59,918 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:00,791 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:00,831 - INFO - [Engine] Tick 286: 2024-03-12 09:15:00
+2025-11-07 11:17:04,121 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:05,122 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:05,160 - INFO - [Engine] Tick 287: 2024-03-12 10:15:00
+2025-11-07 11:17:08,486 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:08,524 - INFO - [Engine] Tick 288: 2024-03-12 11:15:00
+2025-11-07 11:17:11,806 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:11,846 - INFO - [Engine] Tick 289: 2024-03-12 12:15:00
+2025-11-07 11:17:14,502 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:14,540 - INFO - [Engine] Tick 290: 2024-03-12 13:15:00
+2025-11-07 11:17:17,201 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:17,241 - INFO - [Engine] Tick 291: 2024-03-12 14:15:00
+2025-11-07 11:17:19,936 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:19,976 - INFO - [Engine] Tick 292: 2024-03-12 15:15:00
+2025-11-07 11:17:22,633 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:23,326 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:23,368 - INFO - [Engine] Tick 293: 2024-03-13 09:15:00
+2025-11-07 11:17:27,237 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:27,961 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:28,005 - INFO - [Engine] Tick 294: 2024-03-13 10:15:00
+2025-11-07 11:17:31,307 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:31,347 - INFO - [Engine] Tick 295: 2024-03-13 11:15:00
+2025-11-07 11:17:34,329 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:34,370 - INFO - [Engine] Tick 296: 2024-03-13 12:15:00
+2025-11-07 11:17:37,698 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:37,744 - INFO - [Engine] Tick 297: 2024-03-13 13:15:00
+2025-11-07 11:17:40,862 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:40,904 - INFO - [Engine] Tick 298: 2024-03-13 14:15:00
+2025-11-07 11:17:44,004 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:44,045 - INFO - [Engine] Tick 299: 2024-03-13 15:15:00
+2025-11-07 11:17:47,084 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:48,091 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:48,135 - INFO - [Engine] Tick 300: 2024-03-14 09:15:00
+2025-11-07 11:17:51,671 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:52,635 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:52,676 - INFO - [Engine] Tick 301: 2024-03-14 10:15:00
+2025-11-07 11:17:55,254 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:55,296 - INFO - [Engine] Tick 302: 2024-03-14 11:15:00
+2025-11-07 11:17:57,908 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:17:57,946 - INFO - [Engine] Tick 303: 2024-03-14 12:15:00
+2025-11-07 11:18:00,988 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:01,029 - INFO - [Engine] Tick 304: 2024-03-14 13:15:00
+2025-11-07 11:18:03,677 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:03,719 - INFO - [Engine] Tick 305: 2024-03-14 14:15:00
+2025-11-07 11:18:06,494 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:06,536 - INFO - [Engine] Tick 306: 2024-03-14 15:15:00
+2025-11-07 11:18:09,079 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:09,808 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:09,848 - INFO - [Engine] Tick 307: 2024-03-15 09:15:00
+2025-11-07 11:18:14,492 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:15,229 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:15,270 - INFO - [Engine] Tick 308: 2024-03-15 10:15:00
+2025-11-07 11:18:18,421 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:18,460 - INFO - [Engine] Tick 309: 2024-03-15 11:15:00
+2025-11-07 11:18:21,122 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:21,162 - INFO - [Engine] Tick 310: 2024-03-15 12:15:00
+2025-11-07 11:18:23,601 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:23,641 - INFO - [Engine] Tick 311: 2024-03-15 13:15:00
+2025-11-07 11:18:26,068 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:26,114 - INFO - [Engine] Tick 312: 2024-03-15 14:15:00
+2025-11-07 11:18:28,644 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:28,684 - INFO - [Engine] Tick 313: 2024-03-15 15:15:00
+2025-11-07 11:18:31,299 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:32,052 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:32,094 - INFO - [Engine] Tick 314: 2024-03-18 09:15:00
+2025-11-07 11:18:35,999 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:36,628 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:36,669 - INFO - [Engine] Tick 315: 2024-03-18 10:15:00
+2025-11-07 11:18:39,240 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:39,282 - INFO - [Engine] Tick 316: 2024-03-18 11:15:00
+2025-11-07 11:18:42,142 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:42,184 - INFO - [Engine] Tick 317: 2024-03-18 12:15:00
+2025-11-07 11:18:44,958 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:45,000 - INFO - [Engine] Tick 318: 2024-03-18 13:15:00
+2025-11-07 11:18:47,606 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:47,648 - INFO - [Engine] Tick 319: 2024-03-18 14:15:00
+2025-11-07 11:18:50,533 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:50,574 - INFO - [Engine] Tick 320: 2024-03-18 15:15:00
+2025-11-07 11:18:53,098 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:53,806 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:53,848 - INFO - [Engine] Tick 321: 2024-03-19 09:15:00
+2025-11-07 11:18:57,137 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:57,890 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:18:57,932 - INFO - [Engine] Tick 322: 2024-03-19 10:15:00
+2025-11-07 11:19:01,099 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:19:01,139 - INFO - [Engine] Tick 323: 2024-03-19 11:15:00
+2025-11-07 11:19:03,917 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:19:03,959 - INFO - [Engine] Tick 324: 2024-03-19 12:15:00
+2025-11-07 11:19:06,612 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:19:06,654 - INFO - [Engine] Tick 325: 2024-03-19 13:15:00
+2025-11-07 11:19:09,062 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:19:09,103 - INFO - [Engine] Tick 326: 2024-03-19 14:15:00
+2025-11-07 11:19:11,812 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:19:11,853 - INFO - [Engine] Tick 327: 2024-03-19 15:15:00
+2025-11-07 11:19:14,470 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:19:15,377 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:19:15,420 - INFO - [Engine] Tick 328: 2024-03-20 09:15:00
+2025-11-07 11:19:19,455 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:19:20,363 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:19:20,403 - INFO - [Engine] Tick 329: 2024-03-20 10:15:00
+2025-11-07 11:19:23,978 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:19:24,018 - INFO - [Engine] Tick 330: 2024-03-20 11:15:00
+2025-11-07 11:19:27,564 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:19:27,609 - INFO - [Engine] Tick 331: 2024-03-20 12:15:00
+2025-11-07 11:19:31,204 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:19:31,247 - INFO - [Engine] Tick 332: 2024-03-20 13:15:00
+2025-11-07 11:19:35,078 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:19:35,123 - INFO - [Engine] Tick 333: 2024-03-20 14:15:00
+2025-11-07 11:19:38,853 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:19:38,894 - INFO - [Engine] Tick 334: 2024-03-20 15:15:00
+2025-11-07 11:19:42,641 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:19:43,440 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:19:43,487 - INFO - [Engine] Tick 335: 2024-03-21 09:15:00
+2025-11-07 11:19:47,075 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:19:47,828 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:19:47,871 - INFO - [Engine] Tick 336: 2024-03-21 10:15:00
+2025-11-07 11:19:51,671 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:19:51,712 - INFO - [Engine] Tick 337: 2024-03-21 11:15:00
+2025-11-07 11:19:54,639 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:19:54,681 - INFO - [Engine] Tick 338: 2024-03-21 12:15:00
+2025-11-07 11:19:57,832 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:19:57,873 - INFO - [Engine] Tick 339: 2024-03-21 13:15:00
+2025-11-07 11:20:01,009 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:20:01,050 - INFO - [Engine] Tick 340: 2024-03-21 14:15:00
+2025-11-07 11:20:04,397 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:20:04,439 - INFO - [Engine] Tick 341: 2024-03-21 15:15:00
+2025-11-07 11:20:07,365 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:20:08,277 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:20:08,318 - INFO - [Engine] Tick 342: 2024-03-22 09:15:00
+2025-11-07 11:20:11,732 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:20:12,649 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:20:12,695 - INFO - [Engine] Tick 343: 2024-03-22 10:15:00
+2025-11-07 11:20:16,343 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:20:16,386 - INFO - [Engine] Tick 344: 2024-03-22 11:15:00
+2025-11-07 11:20:19,401 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:20:19,443 - INFO - [Engine] Tick 345: 2024-03-22 12:15:00
+2025-11-07 11:20:22,466 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:20:22,505 - INFO - [Engine] Tick 346: 2024-03-22 13:15:00
+2025-11-07 11:20:25,608 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:20:25,649 - INFO - [Engine] Tick 347: 2024-03-22 14:15:00
+2025-11-07 11:20:28,943 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:20:28,990 - INFO - [Engine] Tick 348: 2024-03-22 15:15:00
+2025-11-07 11:20:32,188 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:20:32,990 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:20:33,033 - INFO - [Engine] Tick 349: 2024-03-26 09:15:00
+2025-11-07 11:20:36,720 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:20:37,564 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:20:37,606 - INFO - [Engine] Tick 350: 2024-03-26 10:15:00
+2025-11-07 11:20:40,392 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:20:40,433 - INFO - [Engine] Tick 351: 2024-03-26 11:15:00
+2025-11-07 11:20:43,420 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:20:43,461 - INFO - [Engine] Tick 352: 2024-03-26 12:15:00
+2025-11-07 11:20:46,740 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:20:46,784 - INFO - [Engine] Tick 353: 2024-03-26 13:15:00
+2025-11-07 11:20:50,299 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:20:50,345 - INFO - [Engine] Tick 354: 2024-03-26 14:15:00
+2025-11-07 11:20:53,571 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:20:53,613 - INFO - [Engine] Tick 355: 2024-03-26 15:15:00
+2025-11-07 11:20:56,738 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:20:57,594 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:20:57,638 - INFO - [Engine] Tick 356: 2024-03-27 09:15:00
+2025-11-07 11:21:01,979 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:21:02,858 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:21:02,901 - INFO - [Engine] Tick 357: 2024-03-27 10:15:00
+2025-11-07 11:21:05,831 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:21:05,874 - INFO - [Engine] Tick 358: 2024-03-27 11:15:00
+2025-11-07 11:21:08,533 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:21:08,576 - INFO - [Engine] Tick 359: 2024-03-27 12:15:00
+2025-11-07 11:21:11,137 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:21:11,188 - INFO - [Engine] Tick 360: 2024-03-27 13:15:00
+2025-11-07 11:21:13,662 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:21:13,704 - INFO - [Engine] Tick 361: 2024-03-27 14:15:00
+2025-11-07 11:21:16,112 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:21:16,155 - INFO - [Engine] Tick 362: 2024-03-27 15:15:00
+2025-11-07 11:21:18,639 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:21:19,301 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:21:19,347 - INFO - [Engine] Tick 363: 2024-03-28 09:15:00
+2025-11-07 11:21:23,033 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:21:23,959 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:21:24,000 - INFO - [Engine] Tick 364: 2024-03-28 10:15:00
+2025-11-07 11:21:27,501 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:21:27,543 - INFO - [Engine] Tick 365: 2024-03-28 11:15:00
+2025-11-07 11:21:30,731 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:21:30,777 - INFO - [Engine] Tick 366: 2024-03-28 12:15:00
+2025-11-07 11:21:34,159 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:21:34,211 - INFO - [Engine] Tick 367: 2024-03-28 13:15:00
+2025-11-07 11:21:37,915 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:21:37,957 - INFO - [Engine] Tick 368: 2024-03-28 14:15:00
+2025-11-07 11:21:41,853 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:21:41,894 - INFO - [Engine] Tick 369: 2024-03-28 15:15:00
+2025-11-07 11:21:45,153 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:21:46,049 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:21:46,092 - INFO - [Engine] Tick 370: 2024-04-01 09:15:00
+2025-11-07 11:21:49,615 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:21:50,423 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:21:50,466 - INFO - [Engine] Tick 371: 2024-04-01 10:15:00
+2025-11-07 11:21:53,683 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:21:53,724 - INFO - [Engine] Tick 372: 2024-04-01 11:15:00
+2025-11-07 11:21:57,337 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:21:57,377 - INFO - [Engine] Tick 373: 2024-04-01 12:15:00
+2025-11-07 11:22:00,590 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:00,633 - INFO - [Engine] Tick 374: 2024-04-01 13:15:00
+2025-11-07 11:22:03,600 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:03,643 - INFO - [Engine] Tick 375: 2024-04-01 14:15:00
+2025-11-07 11:22:06,457 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:06,500 - INFO - [Engine] Tick 376: 2024-04-01 15:15:00
+2025-11-07 11:22:09,957 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:10,785 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:10,832 - INFO - [Engine] Tick 377: 2024-04-02 09:15:00
+2025-11-07 11:22:13,422 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:14,226 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:14,268 - INFO - [Engine] Tick 378: 2024-04-02 10:15:00
+2025-11-07 11:22:17,069 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:17,109 - INFO - [Engine] Tick 379: 2024-04-02 11:15:00
+2025-11-07 11:22:20,099 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:20,145 - INFO - [Engine] Tick 380: 2024-04-02 12:15:00
+2025-11-07 11:22:23,588 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:23,629 - INFO - [Engine] Tick 381: 2024-04-02 13:15:00
+2025-11-07 11:22:26,694 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:26,739 - INFO - [Engine] Tick 382: 2024-04-02 14:15:00
+2025-11-07 11:22:29,949 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:29,992 - INFO - [Engine] Tick 383: 2024-04-02 15:15:00
+2025-11-07 11:22:32,905 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:33,682 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:33,728 - INFO - [Engine] Tick 384: 2024-04-03 09:15:00
+2025-11-07 11:22:36,861 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:37,708 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:37,762 - INFO - [Engine] Tick 385: 2024-04-03 10:15:00
+2025-11-07 11:22:41,616 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:41,662 - INFO - [Engine] Tick 386: 2024-04-03 11:15:00
+2025-11-07 11:22:45,333 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:45,376 - INFO - [Engine] Tick 387: 2024-04-03 12:15:00
+2025-11-07 11:22:48,408 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:48,452 - INFO - [Engine] Tick 388: 2024-04-03 13:15:00
+2025-11-07 11:22:51,674 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:51,716 - INFO - [Engine] Tick 389: 2024-04-03 14:15:00
+2025-11-07 11:22:54,011 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:54,054 - INFO - [Engine] Tick 390: 2024-04-03 15:15:00
+2025-11-07 11:22:56,596 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:57,302 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:22:57,345 - INFO - [Engine] Tick 391: 2024-04-04 09:15:00
+2025-11-07 11:23:00,170 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:01,206 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:01,250 - INFO - [Engine] Tick 392: 2024-04-04 10:15:00
+2025-11-07 11:23:03,656 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:03,699 - INFO - [Engine] Tick 393: 2024-04-04 11:15:00
+2025-11-07 11:23:06,098 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:06,144 - INFO - [Engine] Tick 394: 2024-04-04 12:15:00
+2025-11-07 11:23:08,845 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:08,890 - INFO - [Engine] Tick 395: 2024-04-04 13:15:00
+2025-11-07 11:23:11,755 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:11,800 - INFO - [Engine] Tick 396: 2024-04-04 14:15:00
+2025-11-07 11:23:14,779 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:14,822 - INFO - [Engine] Tick 397: 2024-04-04 15:15:00
+2025-11-07 11:23:17,667 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:18,515 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:18,561 - INFO - [Engine] Tick 398: 2024-04-05 09:15:00
+2025-11-07 11:23:21,748 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:22,772 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:22,819 - INFO - [Engine] Tick 399: 2024-04-05 10:15:00
+2025-11-07 11:23:25,684 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:25,731 - INFO - [Engine] Tick 400: 2024-04-05 11:15:00
+2025-11-07 11:23:28,852 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:28,895 - INFO - [Engine] Tick 401: 2024-04-05 12:15:00
+2025-11-07 11:23:32,068 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:32,111 - INFO - [Engine] Tick 402: 2024-04-05 13:15:00
+2025-11-07 11:23:35,398 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:35,455 - INFO - [Engine] Tick 403: 2024-04-05 14:15:00
+2025-11-07 11:23:38,679 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:38,723 - INFO - [Engine] Tick 404: 2024-04-05 15:15:00
+2025-11-07 11:23:41,891 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:42,679 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:42,726 - INFO - [Engine] Tick 405: 2024-04-08 09:15:00
+2025-11-07 11:23:45,496 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:46,215 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:46,273 - INFO - [Engine] Tick 406: 2024-04-08 10:15:00
+2025-11-07 11:23:49,576 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:49,620 - INFO - [Engine] Tick 407: 2024-04-08 11:15:00
+2025-11-07 11:23:52,673 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:52,716 - INFO - [Engine] Tick 408: 2024-04-08 12:15:00
+2025-11-07 11:23:55,660 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:55,702 - INFO - [Engine] Tick 409: 2024-04-08 13:15:00
+2025-11-07 11:23:58,543 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:23:58,587 - INFO - [Engine] Tick 410: 2024-04-08 14:15:00
+2025-11-07 11:24:02,173 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:24:02,220 - INFO - [Engine] Tick 411: 2024-04-08 15:15:00
+2025-11-07 11:24:05,897 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:24:06,709 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:24:06,758 - INFO - [Engine] Tick 412: 2024-04-09 09:15:00
+2025-11-07 11:24:10,874 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:24:11,575 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:24:11,621 - INFO - [Engine] Tick 413: 2024-04-09 10:15:00
+2025-11-07 11:24:14,946 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:24:14,990 - INFO - [Engine] Tick 414: 2024-04-09 11:15:00
+2025-11-07 11:24:18,367 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:24:18,413 - INFO - [Engine] Tick 415: 2024-04-09 12:15:00
+2025-11-07 11:24:22,016 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:24:22,062 - INFO - [Engine] Tick 416: 2024-04-09 13:15:00
+2025-11-07 11:24:25,708 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:24:25,766 - INFO - [Engine] Tick 417: 2024-04-09 14:15:00
+2025-11-07 11:24:29,629 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:24:29,689 - INFO - [Engine] Tick 418: 2024-04-09 15:15:00
+2025-11-07 11:24:33,422 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:24:34,221 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:24:34,268 - INFO - [Engine] Tick 419: 2024-04-10 09:15:00
+2025-11-07 11:24:37,591 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:24:38,469 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:24:38,513 - INFO - [Engine] Tick 420: 2024-04-10 10:15:00
+2025-11-07 11:24:41,835 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:24:41,881 - INFO - [Engine] Tick 421: 2024-04-10 11:15:00
+2025-11-07 11:24:45,354 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:24:45,397 - INFO - [Engine] Tick 422: 2024-04-10 12:15:00
+2025-11-07 11:24:49,104 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:24:49,147 - INFO - [Engine] Tick 423: 2024-04-10 13:15:00
+2025-11-07 11:24:52,834 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:24:52,877 - INFO - [Engine] Tick 424: 2024-04-10 14:15:00
+2025-11-07 11:24:56,720 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:24:56,767 - INFO - [Engine] Tick 425: 2024-04-10 15:15:00
+2025-11-07 11:25:01,460 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:25:02,531 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:25:02,576 - INFO - [Engine] Tick 426: 2024-04-12 09:15:00
+2025-11-07 11:25:06,020 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:25:07,022 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:25:07,065 - INFO - [Engine] Tick 427: 2024-04-12 10:15:00
+2025-11-07 11:25:10,122 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:25:10,167 - INFO - [Engine] Tick 428: 2024-04-12 11:15:00
+2025-11-07 11:25:12,941 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:25:12,984 - INFO - [Engine] Tick 429: 2024-04-12 12:15:00
+2025-11-07 11:25:15,874 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:25:15,918 - INFO - [Engine] Tick 430: 2024-04-12 13:15:00
+2025-11-07 11:25:19,634 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:25:19,678 - INFO - [Engine] Tick 431: 2024-04-12 14:15:00
+2025-11-07 11:25:23,443 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:25:23,486 - INFO - [Engine] Tick 432: 2024-04-12 15:15:00
+2025-11-07 11:25:26,859 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:25:28,026 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:25:28,074 - INFO - [Engine] Tick 433: 2024-04-15 09:15:00
+2025-11-07 11:25:32,018 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:25:32,762 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:25:32,808 - INFO - [Engine] Tick 434: 2024-04-15 10:15:00
+2025-11-07 11:25:35,728 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:25:35,777 - INFO - [Engine] Tick 435: 2024-04-15 11:15:00
+2025-11-07 11:25:38,536 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:25:38,583 - INFO - [Engine] Tick 436: 2024-04-15 12:15:00
+2025-11-07 11:25:41,557 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:25:41,613 - INFO - [Engine] Tick 437: 2024-04-15 13:15:00
+2025-11-07 11:25:44,551 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:25:44,596 - INFO - [Engine] Tick 438: 2024-04-15 14:15:00
+2025-11-07 11:25:47,637 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:25:47,682 - INFO - [Engine] Tick 439: 2024-04-15 15:15:00
+2025-11-07 11:25:51,210 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:25:52,068 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:25:52,116 - INFO - [Engine] Tick 440: 2024-04-16 09:15:00
+2025-11-07 11:25:56,037 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:25:56,819 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:25:56,865 - INFO - [Engine] Tick 441: 2024-04-16 10:15:00
+2025-11-07 11:26:00,117 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:26:00,168 - INFO - [Engine] Tick 442: 2024-04-16 11:15:00
+2025-11-07 11:26:03,422 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:26:03,468 - INFO - [Engine] Tick 443: 2024-04-16 12:15:00
+2025-11-07 11:26:06,482 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:26:06,528 - INFO - [Engine] Tick 444: 2024-04-16 13:15:00
+2025-11-07 11:26:09,637 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:26:09,683 - INFO - [Engine] Tick 445: 2024-04-16 14:15:00
+2025-11-07 11:26:12,924 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:26:12,969 - INFO - [Engine] Tick 446: 2024-04-16 15:15:00
+2025-11-07 11:26:16,221 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:26:17,092 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:26:17,137 - INFO - [Engine] Tick 447: 2024-04-18 09:15:00
+2025-11-07 11:26:20,773 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:26:21,606 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:26:21,651 - INFO - [Engine] Tick 448: 2024-04-18 10:15:00
+2025-11-07 11:26:25,148 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:26:25,193 - INFO - [Engine] Tick 449: 2024-04-18 11:15:00
+2025-11-07 11:26:28,625 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:26:28,671 - INFO - [Engine] Tick 450: 2024-04-18 12:15:00
+2025-11-07 11:26:32,252 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:26:32,295 - INFO - [Engine] Tick 451: 2024-04-18 13:15:00
+2025-11-07 11:26:35,628 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:26:35,674 - INFO - [Engine] Tick 452: 2024-04-18 14:15:00
+2025-11-07 11:26:39,192 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:26:39,239 - INFO - [Engine] Tick 453: 2024-04-18 15:15:00
+2025-11-07 11:26:42,546 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:26:43,455 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:26:43,501 - INFO - [Engine] Tick 454: 2024-04-19 09:15:00
+2025-11-07 11:26:47,390 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:26:48,512 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:26:48,556 - INFO - [Engine] Tick 455: 2024-04-19 10:15:00
+2025-11-07 11:26:52,122 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:26:52,168 - INFO - [Engine] Tick 456: 2024-04-19 11:15:00
+2025-11-07 11:26:55,398 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:26:55,441 - INFO - [Engine] Tick 457: 2024-04-19 12:15:00
+2025-11-07 11:26:58,620 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:26:58,665 - INFO - [Engine] Tick 458: 2024-04-19 13:15:00
+2025-11-07 11:27:01,637 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:27:01,680 - INFO - [Engine] Tick 459: 2024-04-19 14:15:00
+2025-11-07 11:27:04,538 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:27:04,585 - INFO - [Engine] Tick 460: 2024-04-19 15:15:00
+2025-11-07 11:27:07,669 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:27:08,360 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:27:08,408 - INFO - [Engine] Tick 461: 2024-04-22 09:15:00
+2025-11-07 11:27:12,221 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:27:12,876 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:27:12,920 - INFO - [Engine] Tick 462: 2024-04-22 10:15:00
+2025-11-07 11:27:16,357 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:27:16,402 - INFO - [Engine] Tick 463: 2024-04-22 11:15:00
+2025-11-07 11:27:19,466 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:27:19,511 - INFO - [Engine] Tick 464: 2024-04-22 12:15:00
+2025-11-07 11:27:22,118 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:27:22,163 - INFO - [Engine] Tick 465: 2024-04-22 13:15:00
+2025-11-07 11:27:24,919 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:27:24,966 - INFO - [Engine] Tick 466: 2024-04-22 14:15:00
+2025-11-07 11:27:28,096 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:27:28,141 - INFO - [Engine] Tick 467: 2024-04-22 15:15:00
+2025-11-07 11:27:31,209 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:27:32,271 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:27:32,318 - INFO - [Engine] Tick 468: 2024-04-23 09:15:00
+2025-11-07 11:27:35,454 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:27:36,466 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:27:36,512 - INFO - [Engine] Tick 469: 2024-04-23 10:15:00
+2025-11-07 11:27:39,899 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:27:39,948 - INFO - [Engine] Tick 470: 2024-04-23 11:15:00
+2025-11-07 11:27:43,396 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:27:43,442 - INFO - [Engine] Tick 471: 2024-04-23 12:15:00
+2025-11-07 11:27:46,629 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:27:46,674 - INFO - [Engine] Tick 472: 2024-04-23 13:15:00
+2025-11-07 11:27:50,060 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:27:50,106 - INFO - [Engine] Tick 473: 2024-04-23 14:15:00
+2025-11-07 11:27:53,412 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:27:53,458 - INFO - [Engine] Tick 474: 2024-04-23 15:15:00
+2025-11-07 11:27:56,681 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:27:57,601 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:27:57,647 - INFO - [Engine] Tick 475: 2024-04-24 09:15:00
+2025-11-07 11:28:00,983 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:28:01,897 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:28:01,943 - INFO - [Engine] Tick 476: 2024-04-24 10:15:00
+2025-11-07 11:28:05,583 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:28:05,628 - INFO - [Engine] Tick 477: 2024-04-24 11:15:00
+2025-11-07 11:28:08,536 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:28:08,582 - INFO - [Engine] Tick 478: 2024-04-24 12:15:00
+2025-11-07 11:28:11,761 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:28:11,807 - INFO - [Engine] Tick 479: 2024-04-24 13:15:00
+2025-11-07 11:28:15,044 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:28:15,090 - INFO - [Engine] Tick 480: 2024-04-24 14:15:00
+2025-11-07 11:28:18,199 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:28:18,246 - INFO - [Engine] Tick 481: 2024-04-24 15:15:00
+2025-11-07 11:28:21,360 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:28:22,227 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:28:22,276 - INFO - [Engine] Tick 482: 2024-04-25 09:15:00
+2025-11-07 11:28:25,689 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:28:26,637 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:28:26,682 - INFO - [Engine] Tick 483: 2024-04-25 10:15:00
+2025-11-07 11:28:30,038 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:28:30,085 - INFO - [Engine] Tick 484: 2024-04-25 11:15:00
+2025-11-07 11:28:33,503 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:28:33,549 - INFO - [Engine] Tick 485: 2024-04-25 12:15:00
+2025-11-07 11:28:37,116 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:28:37,162 - INFO - [Engine] Tick 486: 2024-04-25 13:15:00
+2025-11-07 11:28:40,513 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:28:40,560 - INFO - [Engine] Tick 487: 2024-04-25 14:15:00
+2025-11-07 11:28:43,690 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:28:43,737 - INFO - [Engine] Tick 488: 2024-04-25 15:15:00
+2025-11-07 11:28:47,049 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:28:47,962 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:28:48,011 - INFO - [Engine] Tick 489: 2024-04-26 09:15:00
+2025-11-07 11:28:51,238 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:28:52,435 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:28:52,482 - INFO - [Engine] Tick 490: 2024-04-26 10:15:00
+2025-11-07 11:28:56,107 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:28:56,154 - INFO - [Engine] Tick 491: 2024-04-26 11:15:00
+2025-11-07 11:28:59,804 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:28:59,852 - INFO - [Engine] Tick 492: 2024-04-26 12:15:00
+2025-11-07 11:29:03,117 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:29:03,165 - INFO - [Engine] Tick 493: 2024-04-26 13:15:00
+2025-11-07 11:29:06,353 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:29:06,399 - INFO - [Engine] Tick 494: 2024-04-26 14:15:00
+2025-11-07 11:29:09,601 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:29:09,647 - INFO - [Engine] Tick 495: 2024-04-26 15:15:00
+2025-11-07 11:29:12,963 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:29:13,905 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:29:13,953 - INFO - [Engine] Tick 496: 2024-04-29 09:15:00
+2025-11-07 11:29:17,352 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:29:18,415 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:29:18,462 - INFO - [Engine] Tick 497: 2024-04-29 10:15:00
+2025-11-07 11:29:21,149 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:29:21,197 - INFO - [Engine] Tick 498: 2024-04-29 11:15:00
+2025-11-07 11:29:24,110 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:29:24,159 - INFO - [Engine] Tick 499: 2024-04-29 12:15:00
+2025-11-07 11:29:26,780 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:29:26,828 - INFO - [Engine] Tick 500: 2024-04-29 13:15:00
+2025-11-07 11:29:29,907 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:29:29,956 - INFO - [Engine] Tick 501: 2024-04-29 14:15:00
+2025-11-07 11:29:33,283 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:29:33,329 - INFO - [Engine] Tick 502: 2024-04-29 15:15:00
+2025-11-07 11:29:36,523 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:29:37,427 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:29:37,477 - INFO - [Engine] Tick 503: 2024-04-30 09:15:00
+2025-11-07 11:29:41,795 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:29:42,650 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:29:42,697 - INFO - [Engine] Tick 504: 2024-04-30 10:15:00
+2025-11-07 11:29:46,028 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:29:46,076 - INFO - [Engine] Tick 505: 2024-04-30 11:15:00
+2025-11-07 11:29:49,529 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:29:49,576 - INFO - [Engine] Tick 506: 2024-04-30 12:15:00
+2025-11-07 11:29:53,207 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:29:53,257 - INFO - [Engine] Tick 507: 2024-04-30 13:15:00
+2025-11-07 11:29:56,253 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:29:56,301 - INFO - [Engine] Tick 508: 2024-04-30 14:15:00
+2025-11-07 11:29:59,467 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:29:59,513 - INFO - [Engine] Tick 509: 2024-04-30 15:15:00
+2025-11-07 11:30:03,572 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-07 11:30:04,575 - INFO - HTTP Request: POST http://localhost:8000/v1/chat/completions "HTTP/1.1 200 OK"

@@ -1,0 +1,34 @@
+{
+  "last_timestamp_processed": "2024-04-12T10:15:00",
+  "state": {
+    "entered": false,
+    "entry_time": null,
+    "entry_price": null,
+    "side": null,
+    "exited": false,
+    "exit_time": null,
+    "exit_price": null,
+    "exit_reason": null,
+    "pnl_pct": null,
+    "open_position": false,
+    "unrealized_pct": null,
+    "note": null
+  },
+  "current_plan": {
+    "status": "No trade",
+    "brief_reason": "The market has just opened and there is a potential for a gap up opening due to the US index. However, the expert suggests that BankNifty could see a potential reversal due to overextension if it reaches the 48500 target. Given the bullish sentiment and the current open price of 48912.0, it is advisable to wait for a confirmation of a trend reversal before entering a new trade. The open position, if any, will be carried forward to the next session.",
+    "type": "none",
+    "entry_at": 0.0,
+    "target": 0.0,
+    "stoploss": 0.0
+  },
+  "last_close_plan": {
+    "status": "No trade",
+    "brief_reason": "The market has closed for the day and there is no confirmation of a reversal yet. No new trade is advisable at this time. The open position, if any, will be carried forward to the next session.",
+    "type": "none",
+    "entry_at": 0.0,
+    "target": 0.0,
+    "stoploss": 0.0
+  },
+  "memory_str": "{\"side\": \"long\", \"entry_price\": 48091.85, \"exit_price\": 48400.0, \"pnl_pct\": 0.6408, \"exit_reason\": \"target\"}"
+}

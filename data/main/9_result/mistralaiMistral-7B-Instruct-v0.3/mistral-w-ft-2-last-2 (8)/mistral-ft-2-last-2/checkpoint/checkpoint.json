@@ -1,0 +1,34 @@
+{
+  "last_timestamp_processed": "2024-04-30T15:29:00",
+  "state": {
+    "entered": false,
+    "entry_time": null,
+    "entry_price": null,
+    "side": null,
+    "exited": false,
+    "exit_time": null,
+    "exit_price": null,
+    "exit_reason": null,
+    "pnl_pct": null,
+    "open_position": false,
+    "unrealized_pct": null,
+    "note": null
+  },
+  "current_plan": {
+    "status": "No trade",
+    "brief_reason": "Market is closed for the day. No new trade is advisable as the resistance level from the rising wedge has not been tested yet. The open position from the short trade executed earlier today can be closed at the market price tomorrow, considering the bullish market sentiment and the potential for a retracement.",
+    "type": "none",
+    "entry_at": 0.0,
+    "target": 0.0,
+    "stoploss": 0.0
+  },
+  "last_close_plan": {
+    "status": "No trade",
+    "brief_reason": "Market is closed for the day. No new trade is advisable as the resistance level from the rising wedge has not been tested yet. The open position from the short trade executed earlier today can be closed at the market price tomorrow, considering the bullish market sentiment and the potential for a retracement.",
+    "type": "none",
+    "entry_at": 0.0,
+    "target": 0.0,
+    "stoploss": 0.0
+  },
+  "memory_str": "{\"side\": \"short\", \"entry_price\": 48660.0, \"exit_price\": 48860.0, \"pnl_pct\": -0.411, \"exit_reason\": \"stoploss\"}"
+}

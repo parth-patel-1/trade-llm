@@ -138,7 +138,7 @@ class Engine:
             },
         }
 
-    def _force_flatten_position(self, ts: datetime, reason: Literal["target", "stoploss", "Exited at market price","market close time exit"]):
+    def _force_flatten_position(self, ts: datetime, reason: Literal["target", "stoploss", "Exited at market price","market close"]):
         """
         Exit any open position at the close of timestamp ts.
         This logs realized stats, updates memory_str, and resets self.state.
@@ -216,7 +216,8 @@ class Engine:
                 self.last_slice_start = self.last_timestamp_processed
             elif timeline:
                 self.last_slice_start = timeline[0]
-
+        
+        post_must_flatten=False
         for i, ts in enumerate(timeline):
             self.log.info(f"[Engine] Tick {i}: {ts}")
             print(ts)
@@ -285,6 +286,8 @@ class Engine:
 
                 first_plan = self.llm.trade_plan(user_decide)
                 
+                self.current_plan = first_plan
+
                 post_must_flatten = False
                 if self.state.open_position and self.current_plan is not None:
                     
@@ -295,10 +298,12 @@ class Engine:
                         and self.current_plan.type != self.state.side
                     ):
                         post_must_flatten = True
-
+                        side_change=True
                     if post_must_flatten:
                         self._force_flatten_position(ts, reason="Exited at market price")
                         self.last_slice_start = ts
+                        if side_change:
+                            post_must_flatten=False
 
                 # Commit plan+context
                 self.current_plan = first_plan
@@ -391,10 +396,13 @@ class Engine:
                         post_must_flatten = True
                     elif new_plan.status == "Trade" and new_plan.type != self.state.side:
                         post_must_flatten = True
+                        side_change=True
 
                 if post_must_flatten:
                     self._force_flatten_position(ts, reason="Exited at market price")
                     self.last_slice_start = ts
+                    if side_change:
+                        post_must_flatten=False
 
                 # STEP 4: accept/record plan + summary
                 self.current_plan = new_plan
@@ -483,10 +491,13 @@ class Engine:
                         post_must_flatten = True
                     elif new_plan.status == "Trade" and new_plan.type != self.state.side:
                         post_must_flatten = True
+                        side_change=True
 
                 if post_must_flatten:
                     self._force_flatten_position(ts, reason="Exited at market price")
                     self.last_slice_start = ts
+                    if side_change:
+                        post_must_flatten=False
 
                 # STEP 4: record plan + summary
                 self.current_plan = new_plan
@@ -501,7 +512,7 @@ class Engine:
                     print(ts+timedelta(minutes=14))
 
                     # STEP 1: simulate previous slice with current plan
-                    if self.last_slice_start and self.current_plan and post_must_flatten = False:
+                    if self.last_slice_start and self.current_plan and post_must_flatten == False:
                         intraday = slice_intraday(self.bundle.df_bn_1m, self.last_slice_start,(ts+timedelta(minutes=14)))
                         if not intraday.empty:
                             new_state = simulate_trade_from_signal(
@@ -564,9 +575,13 @@ class Engine:
                             post_must_flatten = True
                         elif close_plan.status == "Trade" and close_plan.type != self.state.side:
                             post_must_flatten = True
+                            side_change=True
 
                     if post_must_flatten:
-                        self._force_flatten_position((ts+timedelta(minutes=14)), reason="market close time exit")
+                        self._force_flatten_position((ts+timedelta(minutes=14)), reason="market close")
+                        self.last_slice_start = ts
+                        if side_change:
+                            post_must_flatten=False
                     
                     if not intraday_data.empty and post_must_flatten == False:
                         # Simulate the trade for the last 1 minutes
